@@ -91,16 +91,6 @@ python eval.py --dataset cambridge --scene kingscollege
 | ACE + GS-CPR | 0.8 / 0.25 |
 | **Ours** | **1.0 / 0.32** * |
 
-### 📌 7-Scenes (Indoor)
-
-| Method | Median Error (cm / °) |
-| :--- | :---: |
-| NeFeS | 2.4 / 0.79 |
-| ACE + GS-CPR | 0.8 / 0.25 |
-| **Ours** | **1.0 / 0.32** * |
-
-> \*注：我们的方法在保持与几何方法 (GS-CPR) 高度可比精度的同时，显著提升了在光照变化下的鲁棒性。
-
 ### 📌 12-Scenes (Recall Rate)
 
 在极其严格的阈值 ($2cm, 2^{\circ}$) 下的召回率：
@@ -111,7 +101,6 @@ python eval.py --dataset cambridge --scene kingscollege
 | ACE (SCR) | 97.2% |
 | **Ours** | **97.7%** |
 
-
 ### 📌 Cambridge Landmarks (Outdoor)
 
 | Method | Median Error (cm / °) |
@@ -119,7 +108,7 @@ python eval.py --dataset cambridge --scene kingscollege
 | ACE | 21 / 0.47 |
 | **Ours** | **20 / 0.48** |
 
-> 📝 引用 (Citation)如果您觉得本项目对您的研究有帮助，请考虑引用：@inproceedings{YourName2025RobustAPR,
+📝 引用 (Citation)如果您觉得本项目对您的研究有帮助，请考虑引用：@inproceedings{YourName2025RobustAPR,
   title={Robust Absolute Pose Regression with 3D Gaussian Splatting and Multi-modal Fusion},
   author={Your Name and Co-authors},
   booktitle={Proceedings of CVM},
